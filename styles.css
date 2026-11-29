@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    background-color: #0A1A32;
+    color: #ffffff;
+}
+
+main {
+    max-width: 1300px; 
+    padding: 60px 84px 40px 200px; 
+}
+
+
+.flex {
+    display: flex;
+    align-items: center;
+}
+
+header {
+    height: 48px;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 228px;
+    height: auto;
+}
+
+nav {
+    gap: 48px; 
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 20px;
+    white-space: nowrap;
+}
+
+nav button {
+    background-color: #E28B94;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 18px;
+    border: none;
+    padding: 10px 28px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.hero {
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.intro_left {
+    max-width: 480px;
+}
+
+.left_text h1 {
+    font-size: 100px;
+}
+
+.left_text h6 {
+    font-size: 30px;
+    color: #EF9C9C;
+    letter-spacing: 50%;
+    margin: 8px 0 32px 0;
+}
+
+.left_text p {
+    font-size: 20px;
+    color: #D8D8D8;
+    margin-bottom: 48px;
+}
+
+.wach-holder {
+    gap: 28px;
+}
+
+.wach {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #0A1A32;
+    padding: 24px 20px;
+    width: 190px;
+}
+
+.wach h3 {
+    font-size: 40px;
+}
+
+.wach span {
+    font-size: 12px;
+    color: #94A3B8;
+    margin-bottom: 16px;
+}
+
+.wach img {
+    width: 120px;
+    height: auto;
+}
+
+.intro-right {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.intro-right img {
+    width: 500px;
+    height: auto;
+}
